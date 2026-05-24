@@ -1,0 +1,126 @@
+/* Pura background True OLED Black */
+body {
+  margin: 0;
+  background-color: #000000; 
+  color: #ffffff;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Main Form Container */
+.oled-container {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #0d0d0d;
+  border: 1px solid #222;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 229, 255, 0.05); /* Subtle Neon Glow */
+}
+
+/* Header Text */
+.step-header {
+  text-align: center;
+  color: #00e5ff; /* Neon Cyan */
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+}
+
+/* Input Fields Setup */
+.input-group {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #888;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  background-color: #000000;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Glowing effect on typing */
+input:focus, select:focus {
+  outline: none;
+  border-color: #00e5ff;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.3);
+}
+
+/* Buttons */
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 35px;
+  gap: 15px;
+}
+
+button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: #00e5ff;
+  color: #000;
+}
+
+.btn-primary:hover {
+  background-color: #00b3cc;
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.btn-secondary:hover {
+  border-color: #fff;
+  background-color: #111;
+}
+
+/* Summary Box */
+.summary-box {
+  background-color: #000000;
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #222;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-value {
+  color: #00e5ff;
+  font-weight: bold;
+}
